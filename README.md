@@ -7,7 +7,7 @@ Faculté des Sciences Juridiques, Economiques et de Gestion de Jendouba (FSJEG),
 
 - Course instructor: Amal Hammami
 - Lab instructor: Khalil Tarkhani
-- Author: Fadi, 3rd year LNBIS
+- Author: Fedi Mekni, 3rd year LNBIS
 
 ## Description
 
@@ -82,7 +82,7 @@ Dates are stored as `yyyy-MM-dd` text so that `ORDER BY date, time` sorts chrono
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/[YOUR_USERNAME]/AppointmentApp.git
+   git clone https://github.com/FediMekni/AppointmentApp.git
    ```
 2. Open the folder in **Android Studio**.
 3. Wait for the Gradle sync to finish.
