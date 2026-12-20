@@ -23,6 +23,13 @@ AppointmentApp lets a user record and manage client appointments from a simple g
 - Input validation (required fields, selection check before update or delete)
 
 
+## Screenshots
+
+| Add | List | Update | Delete |
+|---|---|---|---|
+| ![Add](Screenshots/add.png) | ![List](Screenshots/list.png) | ![Update](Screenshots/update.png) | ![Delete](Screenshots/delete.png) |
+
+
 ## Technologies
 
 | Component | Technology |
