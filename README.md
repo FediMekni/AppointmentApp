@@ -22,11 +22,6 @@ AppointmentApp lets a user record and manage client appointments from a simple g
 - Date and time chosen with native pickers (no typing errors)
 - Input validation (required fields, selection check before update or delete)
 
-## Screenshots
-
-| Add | List | Update | Delete |
-|---|---|---|---|
-| ![Add](screenshots/add.png) | ![List](screenshots/list.png) | ![Update](screenshots/update.png) | ![Delete](screenshots/delete.png) |
 
 ## Technologies
 
